@@ -21,18 +21,7 @@ Most client repos are private; the live sites are linked above.
 
 ### Tools
 
-<img alt="JavaScript" src="badges/javascript.svg" height="26">
-<img alt="TypeScript" src="badges/typescript.svg" height="26">
-<img alt="React" src="badges/react.svg" height="26">
-<img alt="Next.js" src="badges/nextjs.svg" height="26">
-<img alt="Vue" src="badges/vue.svg" height="26">
-<img alt="HTML" src="badges/html.svg" height="26">
-<img alt="CSS" src="badges/css.svg" height="26">
-<img alt="SQL Server" src="badges/sql-server.svg" height="26">
-<img alt="Git" src="badges/git.svg" height="26">
-<img alt="Networking" src="badges/networking.svg" height="26">
-<img alt="Claude Code" src="badges/claude-code.svg" height="26">
-<img alt="herdr" src="badges/herdr.svg" height="26">
+<img alt="JavaScript" src="badges/javascript.svg"> <img alt="TypeScript" src="badges/typescript.svg"> <img alt="React" src="badges/react.svg"> <img alt="Next.js" src="badges/nextjs.svg"> <img alt="Vue" src="badges/vue.svg"> <img alt="HTML" src="badges/html.svg"> <img alt="CSS" src="badges/css.svg"> <img alt="SQL Server" src="badges/sql-server.svg"> <img alt="Git" src="badges/git.svg"> <img alt="Networking" src="badges/networking.svg"> <img alt="Claude Code" src="badges/claude-code.svg"> <img alt="herdr" src="badges/herdr.svg">
 
 ### Right now
 
