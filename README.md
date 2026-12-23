@@ -21,9 +21,20 @@ Most client repos are private; the live sites are linked above.
 
 ### Tools
 
-`JavaScript` `TypeScript` `React` `Next.js` `Vue` `HTML/CSS` `SQL Server` `Git` `Networking`
+<img alt="JavaScript" src="badges/javascript.svg" height="26">
+<img alt="TypeScript" src="badges/typescript.svg" height="26">
+<img alt="React" src="badges/react.svg" height="26">
+<img alt="Next.js" src="badges/nextjs.svg" height="26">
+<img alt="Vue" src="badges/vue.svg" height="26">
+<img alt="HTML" src="badges/html.svg" height="26">
+<img alt="CSS" src="badges/css.svg" height="26">
+<img alt="SQL Server" src="badges/sql-server.svg" height="26">
+<img alt="Git" src="badges/git.svg" height="26">
+<img alt="Networking" src="badges/networking.svg" height="26">
+<img alt="Claude Code" src="badges/claude-code.svg" height="26">
+<img alt="herdr" src="badges/herdr.svg" height="26">
 
 ### Right now
 
 - 🔐 Learning web security: OWASP-style labs with Burp Suite, and pwn.college
-- 🎸 Off the clock: guitar, billiards, breaking, sneakers
+- 🎸 Off the clock: guitar, breaking
